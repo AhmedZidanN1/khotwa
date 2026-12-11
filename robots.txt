@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ahmedzidann1.github.io/khotwa/sitemap.xml
