@@ -1,0 +1,11 @@
+/* scroll-driven motion layer — khotwa character */
+#sprog{position:fixed;inset-inline:0;top:0;height:3px;z-index:60;background:transparent;pointer-events:none}
+#sprog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));transform-origin:right center;transition:width .08s linear}
+[data-motion] .rv{opacity:0;transform:translate3d(-46px,0,0);transition:opacity .75s cubic-bezier(.2,.9,.2,1),transform .75s cubic-bezier(.2,.9,.2,1);will-change:opacity,transform}
+[data-motion] .rv.in{opacity:1;transform:none}
+html[data-motion="8"] .card img{transition:transform .6s cubic-bezier(.2,.9,.2,1)}
+html[data-motion="8"] .card:hover img{transform:translateX(4px) scale(1.04)}
+@media (prefers-reduced-motion: reduce){
+  [data-motion] .rv{opacity:1!important;transform:none!important;clip-path:none!important}
+  html[data-motion="8"] *{animation:none!important}
+}
