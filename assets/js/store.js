@@ -303,7 +303,7 @@
   window.addEventListener('hashchange',route);
 
   fetch('data/products.json').then(function(r){return r.json()}).then(function(d){
-    PROD = d.products; HERO = (d.hero||[]);
+    PROD = (d.products||[]).filter(function(p){return !p.hidden}); HERO = (d.hero||[]);
     document.title = C.name + ' — ' + C.tagline;
     route();
   }).catch(function(e){
