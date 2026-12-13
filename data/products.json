@@ -1,25 +1,6 @@
 {
  "products": [
   {
-   "name": "حذاء نسائي بكعب عالي رفيع ومقدمة مدببة",
-   "cat": "shoes",
-   "sub": "أحذية للشارع والمناسبات",
-   "price_egp": 1785,
-   "price_usd": 32.9,
-   "was_egp": 0,
-   "discount": 0,
-   "rating": 0,
-   "evals": 0,
-   "sold": "",
-   "img": "assets/img/womens-high-stiletto-heel-shoe.webp",
-   "sizes": [],
-   "colors": [],
-   "desc": "حذاء نسائي بكعب عالي رفيع ومقدمة مدببة — بنعرضها بصور من المنتج نفسه، وبنسألك على المقاس أو اللون اللي تحتاجه قبل ما نأكد الطلب.",
-   "mode": "hybrid",
-   "slug": "womens-high-stiletto-heel-shoe",
-   "alt": "حذاء نسائي بكعب عالي رفيع ومقدمة مدببة — أحذية للشارع والمناسبات من متجر khotwa"
-  },
-  {
    "name": "أحذية رياضية نسائية مبطنة بالصوف بنعل سميك",
    "cat": "shoes",
    "sub": "أحذية للشارع والمناسبات",
@@ -37,25 +18,6 @@
    "mode": "hybrid",
    "slug": "womens-wool-lined-sport-shoes",
    "alt": "أحذية رياضية نسائية مبطنة بالصوف بنعل سميك — أحذية للشارع والمناسبات من متجر khotwa"
-  },
-  {
-   "name": "قباقيب جلد مدبوغ بنعل فلين ودعم قوس",
-   "cat": "shoes",
-   "sub": "أحذية نسائية",
-   "price_egp": 1440,
-   "price_usd": 26.54,
-   "was_egp": 0,
-   "discount": 0,
-   "rating": 0,
-   "evals": 0,
-   "sold": "",
-   "img": "assets/img/leather-clogs-cork-sole-arch-support.webp",
-   "sizes": [],
-   "colors": [],
-   "desc": "قباقيب جلد مدبوغ بنعل فلين ودعم قوس. قطعة من قسم أحذية نسائية، بسعر بالجنيه المصري، وبنأكد التوفر والشحن حسب المحافظة قبل التنفيذ.",
-   "mode": "hybrid",
-   "alt": "قباقيب جلد مدبوغ بنعل فلين ودعم قوس — أحذية نسائية من متجر khotwa",
-   "slug": "leather-clogs-cork-sole-arch-support"
   },
   {
    "name": "أحذية نسائية شتوية جلد بسحاب وبطانة فرو",
@@ -134,25 +96,6 @@
    "alt": "أحذية رياضية نسائية بنقشة فهد — أحذية للشارع والمناسبات من متجر khotwa"
   },
   {
-   "name": "أحذية رجالية شتوية مقاومة للماء",
-   "cat": "shoes",
-   "sub": "أحذية للشارع والمناسبات",
-   "price_egp": 2610,
-   "price_usd": 48.1,
-   "was_egp": 0,
-   "discount": 0,
-   "rating": 0,
-   "evals": 0,
-   "sold": "",
-   "img": "assets/img/mens-waterproof-winter-boots.webp",
-   "sizes": [],
-   "colors": [],
-   "desc": "أحذية رجالية شتوية مقاومة للماء. قطعة من قسم أحذية للشارع والمناسبات، بسعر بالجنيه المصري، وبنأكد التوفر والشحن حسب المحافظة قبل التنفيذ.",
-   "mode": "hybrid",
-   "slug": "mens-waterproof-winter-boots",
-   "alt": "أحذية رجالية شتوية مقاومة للماء — أحذية للشارع والمناسبات من متجر khotwa"
-  },
-  {
    "name": "صنادل نسائية بكعب رفيع على طراز الباليه",
    "cat": "shoes",
    "sub": "أحذية للشارع والمناسبات",
@@ -227,25 +170,6 @@
    "mode": "hybrid",
    "slug": "womens-cotton-sport-shoes-thick-sole",
    "alt": "أحذية رياضية نسائية قطنية بنعل سميك — أحذية للشارع والمناسبات من متجر khotwa"
-  },
-  {
-   "name": "حذاء نسائي شتوي قصير مخملي أسود",
-   "cat": "shoes",
-   "sub": "أحذية للشارع والمناسبات",
-   "price_egp": 1255,
-   "price_usd": 23.13,
-   "was_egp": 0,
-   "discount": 0,
-   "rating": 0,
-   "evals": 0,
-   "sold": "",
-   "img": "assets/img/womens-black-velvet-short-boot.webp",
-   "sizes": [],
-   "colors": [],
-   "desc": "حذاء نسائي شتوي قصير مخملي أسود. قطعة من قسم أحذية للشارع والمناسبات، بسعر بالجنيه المصري، وبنأكد التوفر والشحن حسب المحافظة قبل التنفيذ.",
-   "mode": "hybrid",
-   "slug": "womens-black-velvet-short-boot",
-   "alt": "حذاء نسائي شتوي قصير مخملي أسود — أحذية للشارع والمناسبات من متجر khotwa"
   },
   {
    "name": "أحذية رياضية نسائية عالية الرقبة مبطنة بالفرو",
