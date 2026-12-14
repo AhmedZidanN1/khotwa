@@ -9,51 +9,22 @@
   if(!document.getElementById('azxstyle')){
     var st=document.createElement('style'); st.id='azxstyle';
     st.textContent=
-      '.azx{position:fixed;pointer-events:none;z-index:9;transition:opacity .3s}'+
-      '.azx i{position:absolute;left:0;top:0;overflow:hidden;will-change:transform}'+
-      '.azx i img{position:absolute;left:0;top:0;object-fit:contain}'+
-      '.azsec{will-change:transform,opacity}';
+      '\n.st-cats .st-mini{transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s;will-change:transform}'+'\n.azsec{will-change:transform,opacity}';
     document.head.appendChild(st);
   }
 
-  /* --- exploded product inside the grid --- */
-  var boxes={}, active={};   /* rowIndex -> {card,img,g} */
-  function boxFor(k){
-    if(boxes[k]) return boxes[k];
-    var b=document.createElement('div'); b.className='azx'; b.style.opacity='0';
-    for(var i=0;i<3;i++){var s=document.createElement('i');s.style.clipPath='inset('+(i*33.334)+'% 0 '+(100-(i+1)*33.334)+'% 0)';b.appendChild(s)}
-    document.body.appendChild(b); boxes[k]=b; return b;
-  }
-  function pickCard(row){
+  /* --- centred card lifts (grid-level choreography) --- */
+  function centreCard(row){
     var imgs=[].slice.call(row.querySelectorAll('.st-mini img'));
     if(!imgs.length) return null;
-    var cx=innerWidth/2, best=null, bd=1e9;
+    var best=null,bd=1e9;
     imgs.forEach(function(im){
       var r=im.getBoundingClientRect();
       if(r.width<70||r.width>420||r.top>innerHeight||r.bottom<0) return;
-      var d=Math.abs(r.left+r.width/2-cx);
+      var d=Math.abs((r.left+r.width/2)-innerWidth/2);
       if(d<bd){bd=d;best=im}
     });
     return best;
-  }
-  function paint(k,img,g){
-    var b=boxFor(k);
-    if(!img){b.style.opacity='0';return}
-    var r=img.getBoundingClientRect();
-    b.style.left=r.left+'px'; b.style.top=r.top+'px';
-    b.style.width=r.width+'px'; b.style.height=r.height+'px'; b.style.opacity='1';
-    var strips=b.children, src=img.currentSrc||img.src;
-    for(var i=0;i<3;i++){
-      var s=strips[i];
-      s.style.width=r.width+'px'; s.style.height=r.height+'px';
-      var im=s.firstChild;
-      if(!im){ im=document.createElement('img'); s.appendChild(im); }
-      if(im.getAttribute('src')!==src) im.setAttribute('src',src);
-      im.style.width=r.width+'px'; im.style.height=r.height+'px';
-      var d=(i-1)*g;
-      s.style.transform='translateY('+d.toFixed(1)+'px)';
-    }
-    img.style.opacity=(1-Math.min(.7,g/9)).toFixed(2);
   }
 
   function collect(){
@@ -72,21 +43,21 @@
     /* rows: parallax + exploded card nearest the centre */
     rows.forEach(function(r,i){
       var rb=r.getBoundingClientRect();
-      var far=(rb.bottom<-300||rb.top>vh+300);
-      if(far){ if(active[i]){paint(i,null,0);active[i]=null} return; }
-      var p=(vh-rb.top)/(vh+rb.height);
+      if(rb.bottom<-300||rb.top>innerHeight+300) return;
+      var p=(innerHeight-rb.top)/(innerHeight+rb.height);
       r.style.translate=([-46,58,-34,42][i%4]*(p-.5)*2).toFixed(1)+'px 0';
-      var img=pickCard(r);
-      var cur=active[i];
-      if(cur&&cur.img!==img&&cur.img){cur.img.style.opacity='1'}
-      if(!img){ if(cur){paint(i,null,0);active[i]=null} return; }
-      /* how close the card is to the viewport centre line -> 0..1 */
-      var cr=img.getBoundingClientRect(), c=(cr.top+cr.height/2)/vh;
-      var near=Math.max(0,1-Math.abs(c-.55)*2.2);
-      var g=near*10+(active[i]&&active[i].hover?8:0);
-      paint(i,img,g);
-      active[i]={img:img,hover:active[i]?active[i].hover:false};
-      if(near<.02&&!active[i].hover){ img.style.opacity='1'; }
+      var im=centreCard(r);
+      [].forEach.call(r.querySelectorAll('.st-mini'),function(c){
+        if(im&&im.parentElement===c){
+          var ir=im.getBoundingClientRect();
+          var near=Math.max(0,1-Math.abs((ir.top+ir.height/2)/innerHeight-.55)*2.2);
+          c.style.transform='translateY('+(-near*16).toFixed(1)+'px) scale('+(1+near*.06).toFixed(3)+')';
+          c.style.zIndex=near>.35?'3':'';
+          c.style.boxShadow=near>.35?'0 26px 50px rgba(0,0,0,'+(near*.28).toFixed(2)+')':'';
+        }else{
+          c.style.transform=''; c.style.zIndex=''; c.style.boxShadow='';
+        }
+      });
     });
 
     /* hero: cover backdrop scales, wordmark letters drift */
@@ -118,24 +89,8 @@
     });
   }
 
-  /* hover makes the card under the pointer explode too */
-  function hoverBind(){
-    [].forEach.call(document.querySelectorAll('.st-cats .st-mini img'),function(im){
-      if(im.__azh) return; im.__azh=1;
-      im.addEventListener('pointerenter',function(){
-        var row=im.closest('.st-row'); var i=rows.indexOf(row); if(i<0) return;
-        var cur=active[i]; if(cur&&cur.img&&cur.img!==im) cur.img.style.opacity='1';
-        active[i]={img:im,hover:true}; paint(i,im,16); tick();
-      });
-      im.addEventListener('pointerleave',function(){
-        var row=im.closest('.st-row'); var i=rows.indexOf(row); if(i<0) return;
-        im.style.opacity='1'; if(active[i]&&active[i].img===im) active[i].hover=false; tick();
-      });
-    });
-  }
-
   var tick=raf(draw);
-  function boot(){ collect(); hoverBind(); tick(); }
+  function boot(){ collect(); tick(); }
   if(document.readyState!=='loading') boot(); else document.addEventListener('DOMContentLoaded',boot);
   setInterval(boot,1500);
   addEventListener('scroll',tick,{passive:true});
