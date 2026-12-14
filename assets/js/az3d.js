@@ -65,6 +65,12 @@
     addEventListener('resize',tick,{passive:true});
     tick();
   }
-  if(document.readyState!=='loading') build(); else document.addEventListener('DOMContentLoaded',build);
-  addEventListener('hashchange',function(){setTimeout(build,150)});
+  var tries=0;
+  function boot(){
+    if(document.querySelector('.az3d')) return;
+    if(!document.querySelector('.st-hero')){ if(tries++<60) setTimeout(boot,250); return; }
+    tries=0; build();
+  }
+  if(document.readyState!=='loading') boot(); else document.addEventListener('DOMContentLoaded',boot);
+  setInterval(boot,1500);
 })();
