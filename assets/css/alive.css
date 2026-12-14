@@ -43,3 +43,20 @@
 .st-mark .azw em{position:relative!important;z-index:8!important;text-shadow:0 1px 0 rgba(0,0,0,0)}
 
 .st-mark .azw em{font-family:"Amiri","Reem Kufi",Tajawal,serif!important;font-size:clamp(24px,4vw,42px)!important;font-weight:700!important}
+
+/* ===== product 3D stage v1 ===== */
+.az3d{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;gap:min(6vw,64px);padding:8vh 6vw;perspective:1500px;overflow:hidden;background:radial-gradient(60% 60% at 50% 45%,rgba(255,255,255,.06),transparent 70%)}
+.az3d-in{display:flex;align-items:center;justify-content:center;gap:min(6vw,64px);width:100%;max-width:1180px;flex-wrap:wrap}
+.az3d-stage{position:relative;width:min(72vw,440px);aspect-ratio:4/5;transform-style:preserve-3d;will-change:transform;flex:0 0 auto}
+.az3d-layer{position:absolute;inset:0;background-repeat:no-repeat;background-position:center;background-size:contain;will-change:transform,opacity;border-radius:22px}
+.az3d-layer.l0{filter:drop-shadow(0 40px 70px rgba(0,0,0,.65))}
+.az3d-layer.l1,.az3d-layer.l2,.az3d-layer.l3{opacity:.5;filter:drop-shadow(0 20px 40px rgba(0,0,0,.4))}
+.az3d-ring{position:absolute;inset:auto 0 -6% 0;height:26px;border-radius:50%;background:radial-gradient(50% 50% at 50% 50%,rgba(0,0,0,.6),transparent 70%);transform:translateZ(-60px)}
+.az3d-copy{max-width:min(46vw,420px);flex:1 1 300px}
+.az3d-copy .k{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);opacity:.9}
+.az3d-copy h3{font-size:clamp(24px,3.4vw,40px);line-height:1.35;margin:10px 0 6px}
+.az3d-copy .p{font-family:"Inter",Tajawal,sans-serif;font-size:clamp(20px,2.4vw,28px);font-weight:600;color:var(--accent);margin:0 0 18px}
+.az3d-copy p.d{font-size:15px;line-height:1.95;color:var(--muted);margin:0 0 14px;will-change:transform,opacity}
+.az3d-copy a.go2{display:inline-block;margin-top:10px;padding:12px 22px;border-radius:999px;background:var(--accent);color:#111;font-weight:800}
+@media(max-width:760px){.az3d{padding:6vh 18px}.az3d-stage{width:min(84vw,360px)}.az3d-copy{max-width:100%}}
+@media(prefers-reduced-motion:reduce){.az3d-layer,.az3d-stage,.az3d-copy p.d{transform:none!important;opacity:1!important}}
