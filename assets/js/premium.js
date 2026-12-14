@@ -128,14 +128,18 @@
       var p = Math.min(1, Math.max(0, (-sr.top) / Math.max(1, sr.height - window.innerHeight)));
       stageEl.style.setProperty('--p', p.toFixed(4));
       var layers = $$('.solid img', stageEl);
-      var depth = 3 + p * 15;
       var n = layers.length;
+      var dx = 2 + p * 7, dy = 0.9 + p * 2.2;
+      var maxX = (n - 1) * dx, maxY = (n - 1) * dy;
+      var solid = $('.solid', stageEl);
+      if (solid) solid.style.transform =
+        'translate3d(' + (-maxX / 2).toFixed(1) + 'px,' + (-maxY / 2).toFixed(1) + 'px,0)' +
+        ' rotateY(' + (-26 + p * 52).toFixed(2) + 'deg) rotateX(' + (7 - p * 12).toFixed(2) + 'deg) rotateZ(' + (-3 + p * 6).toFixed(2) + 'deg)';
       for (var i = 0; i < n; i++) {
         var back = n - 1 - i;
-        var z = -back * depth;
-        var taper = 1 - back * 0.0035;
-        layers[i].style.transform = 'translateZ(' + z.toFixed(2) + 'px) scale(' + taper.toFixed(4) + ')';
-        layers[i].style.opacity = back === 0 ? 1 : (0.9 - Math.min(0.5, back * 0.02)).toFixed(3);
+        layers[i].style.transform = 'translate3d(' + (back * dx).toFixed(2) + 'px,' + (back * dy).toFixed(2) + 'px,0)';
+        layers[i].style.opacity = back === 0 ? 1 : (0.62 - Math.min(0.45, back * 0.018)).toFixed(3);
+        layers[i].style.filter = back === 0 ? 'none' : 'brightness(' + (0.72 - Math.min(0.4, back * 0.015)).toFixed(3) + ') saturate(.9)';
         if (back > 0) layers[i].classList.add('pm-back');
       }
       var chips = $$('.phases span', stageEl);
@@ -147,7 +151,7 @@
       var pr = Math.min(1, Math.max(0, (-rr.top) / Math.max(1, rr.height - window.innerHeight)));
       var tr = $('.track', reelEl);
       var dist = Math.max(0, (tr ? tr.scrollWidth : 0) - window.innerWidth + 60);
-      if (tr) tr.style.transform = 'translate3d(' + (-dist * pr).toFixed(1) + 'px,0,0)';
+      if (tr) tr.style.transform = 'translate3d(' + (dist * pr).toFixed(1) + 'px,0,0)';
     }
     var hdr = $('.hdr');
     if (hdr) hdr.classList.toggle('pm-min', y > 40);
