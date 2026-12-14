@@ -664,6 +664,114 @@
    "mode": "hybrid",
    "slug": "men-leather-sandals",
    "alt": "صندل جلد رجالي — أحذية من متجر khotwa"
+  },
+  {
+   "name": "حذاء جلد رجالي بمقدمة معدنية",
+   "cat": "men",
+   "sub": "أحذية رجالية",
+   "price_egp": 3110,
+   "price_usd": 57.32,
+   "was_egp": 0,
+   "discount": 0,
+   "rating": 0,
+   "evals": 0,
+   "sold": "",
+   "img": "assets/img/leather-dress-shoes-metal-toe.webp",
+   "sizes": [
+    "40",
+    "41",
+    "42",
+    "43",
+    "44"
+   ],
+   "colors": [
+    "أسود"
+   ],
+   "desc": "حذاء جلد طبيعي بمقدمة معدنية وكعب منخفض، شكل رسمي ينفع للشغل والمناسبات.",
+   "mode": "hybrid",
+   "slug": "leather-dress-shoes-metal-toe",
+   "alt": "حذاء جلد رجالي بمقدمة معدنية — أحذية رجالية من متجر khotwa"
+  },
+  {
+   "name": "بوت شمواه مبطن بالفرو",
+   "cat": "women",
+   "sub": "أحذية نسائية",
+   "price_egp": 734,
+   "price_usd": 13.53,
+   "was_egp": 0,
+   "discount": 0,
+   "rating": 0,
+   "evals": 0,
+   "sold": "",
+   "img": "assets/img/suede-fur-ankle-boots.webp",
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40"
+   ],
+   "colors": [
+    "بني"
+   ],
+   "desc": "بوت شمواه قصير مبطن بالفرو من الداخل بنعل طري، دافي للشتا.",
+   "mode": "hybrid",
+   "slug": "suede-fur-ankle-boots",
+   "alt": "بوت شمواه مبطن بالفرو — أحذية نسائية من متجر khotwa"
+  },
+  {
+   "name": "إسبادريل قماش بتطريز",
+   "cat": "women",
+   "sub": "أحذية نسائية",
+   "price_egp": 1740,
+   "price_usd": 32.07,
+   "was_egp": 0,
+   "discount": 0,
+   "rating": 0,
+   "evals": 0,
+   "sold": "",
+   "img": "assets/img/espadrille-flamingo-embroidered.webp",
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40"
+   ],
+   "colors": [
+    "أوف وايت"
+   ],
+   "desc": "إسبادريل قماش بنعل حبل وتطريز على الوش، خفيف ومريح للخروج النهاري.",
+   "mode": "hybrid",
+   "slug": "espadrille-flamingo-embroidered",
+   "alt": "إسبادريل قماش بتطريز — أحذية نسائية من متجر khotwa"
+  },
+  {
+   "name": "إسبادريل كتان سادة",
+   "cat": "women",
+   "sub": "أحذية نسائية",
+   "price_egp": 1058,
+   "price_usd": 19.5,
+   "was_egp": 0,
+   "discount": 0,
+   "rating": 0,
+   "evals": 0,
+   "sold": "",
+   "img": "assets/img/espadrille-canvas-plain.webp",
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40"
+   ],
+   "colors": [
+    "بيج"
+   ],
+   "desc": "إسبادريل كتان سادة بنعل حبل، ينفع لبس يومي في الصيف.",
+   "mode": "hybrid",
+   "slug": "espadrille-canvas-plain",
+   "alt": "إسبادريل كتان سادة — أحذية نسائية من متجر khotwa"
   }
  ],
  "hero": [
