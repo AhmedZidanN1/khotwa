@@ -588,6 +588,25 @@
    "mode": "hybrid",
    "slug": "kids-tee-long-cat",
    "alt": "تيشيرت أطفال قطن — ملابس أطفال من متجر khotwa"
+  },
+  {
+   "name": "حذاء قماشي أبيض سهل اللبس",
+   "cat": "shoes",
+   "sub": "أحذية",
+   "price_egp": 1830,
+   "price_usd": 33.73,
+   "was_egp": 0,
+   "discount": 0,
+   "rating": 0,
+   "evals": 0,
+   "sold": "",
+   "img": "assets/img/white-canvas-slip-on.webp",
+   "sizes": [],
+   "colors": [],
+   "desc": "حذاء قماشي أبيض بدون رباط، نعل مسطح مانع للانزلاق",
+   "mode": "hybrid",
+   "slug": "white-canvas-slip-on",
+   "alt": "حذاء قماشي أبيض سهل اللبس — أحذية من متجر khotwa"
   }
  ],
  "hero": [
