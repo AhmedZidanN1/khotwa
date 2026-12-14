@@ -607,6 +607,25 @@
    "mode": "hybrid",
    "slug": "white-canvas-slip-on",
    "alt": "حذاء قماشي أبيض سهل اللبس — أحذية من متجر khotwa"
+  },
+  {
+   "name": "شبشب شتوي بفرو",
+   "cat": "shoes",
+   "sub": "أحذية منزلية",
+   "price_egp": 450,
+   "price_usd": 8.29,
+   "was_egp": 0,
+   "discount": 0,
+   "rating": 0,
+   "evals": 0,
+   "sold": "",
+   "img": "assets/img/winter-fur-clogs.webp",
+   "sizes": [],
+   "colors": [],
+   "desc": "شبشب شتوي بواجهة مغلقة وبطانة فرو دافئة ونعل مضاد للانزلاق",
+   "mode": "hybrid",
+   "slug": "winter-fur-clogs",
+   "alt": "شبشب شتوي بفرو — أحذية منزلية من متجر khotwa"
   }
  ],
  "hero": [
