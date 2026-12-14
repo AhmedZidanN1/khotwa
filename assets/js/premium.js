@@ -124,7 +124,8 @@
     raf = null;
     var y = window.scrollY || 0;
     if (stageEl && stageEl.parentNode && !reduce) {
-      var p = Math.min(1, Math.max(0, (y - mq.stageTop) / (mq.stageH || 1)));
+      var sr = stageEl.getBoundingClientRect();
+      var p = Math.min(1, Math.max(0, (-sr.top) / Math.max(1, sr.height - window.innerHeight)));
       stageEl.style.setProperty('--p', p.toFixed(4));
       var layers = $$('.solid img', stageEl);
       var depth = 3 + p * 15;
@@ -142,9 +143,10 @@
       chips.forEach(function (c, k) { c.classList.toggle('on', k === idx); });
     }
     if (reelEl && reelEl.parentNode && !reduce) {
-      var pr = Math.min(1, Math.max(0, (y - mq.reelTop) / (mq.reelH || 1)));
+      var rr = reelEl.getBoundingClientRect();
+      var pr = Math.min(1, Math.max(0, (-rr.top) / Math.max(1, rr.height - window.innerHeight)));
       var tr = $('.track', reelEl);
-      var dist = Math.max(0, mq.trackW - mq.viewW + 60);
+      var dist = Math.max(0, (tr ? tr.scrollWidth : 0) - window.innerWidth + 60);
       if (tr) tr.style.transform = 'translate3d(' + (-dist * pr).toFixed(1) + 'px,0,0)';
     }
     var hdr = $('.hdr');
