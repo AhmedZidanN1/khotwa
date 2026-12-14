@@ -84,7 +84,7 @@
     [].forEach.call(document.querySelectorAll('.st-cats h2,.st-decon h2,.st-cats .st-rowhead'),function(h,i){
       h.classList.add('azsec');
       var b=h.getBoundingClientRect(), k=Math.min(1,Math.max(0,(vh-b.top-60)/(vh*.45)));
-      h.style.opacity=(.15+k*.85).toFixed(2);
+      h.style.opacity=(.34+k*.66).toFixed(2);
       h.style.transform='translateX('+((1-k)*(i%2?34:-34)).toFixed(1)+'px)';
     });
   }
