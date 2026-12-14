@@ -127,11 +127,15 @@
       var p = Math.min(1, Math.max(0, (y - mq.stageTop) / (mq.stageH || 1)));
       stageEl.style.setProperty('--p', p.toFixed(4));
       var layers = $$('.solid img', stageEl);
-      var depth = 2 + p * 7;
-      for (var i = 0; i < layers.length; i++) {
-        var z = -(layers.length - 1 - i) * depth;
-        layers[i].style.transform = 'translateZ(' + z.toFixed(2) + 'px)';
-        if (i < layers.length - 1) layers[i].classList.add('pm-back');
+      var depth = 3 + p * 15;
+      var n = layers.length;
+      for (var i = 0; i < n; i++) {
+        var back = n - 1 - i;
+        var z = -back * depth;
+        var taper = 1 - back * 0.0035;
+        layers[i].style.transform = 'translateZ(' + z.toFixed(2) + 'px) scale(' + taper.toFixed(4) + ')';
+        layers[i].style.opacity = back === 0 ? 1 : (0.9 - Math.min(0.5, back * 0.02)).toFixed(3);
+        if (back > 0) layers[i].classList.add('pm-back');
       }
       var chips = $$('.phases span', stageEl);
       var idx = p < .34 ? 0 : (p < .68 ? 1 : 2);
