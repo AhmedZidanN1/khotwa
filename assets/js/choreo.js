@@ -25,12 +25,12 @@
     document.body.appendChild(b); boxes[k]=b; return b;
   }
   function pickCard(row){
-    var imgs=[].slice.call(row.querySelectorAll('img'));
+    var imgs=[].slice.call(row.querySelectorAll('.st-mini img'));
     if(!imgs.length) return null;
     var cx=innerWidth/2, best=null, bd=1e9;
     imgs.forEach(function(im){
       var r=im.getBoundingClientRect();
-      if(!r.width||r.top>innerHeight||r.bottom<0) return;
+      if(r.width<70||r.width>420||r.top>innerHeight||r.bottom<0) return;
       var d=Math.abs(r.left+r.width/2-cx);
       if(d<bd){bd=d;best=im}
     });
@@ -120,7 +120,7 @@
 
   /* hover makes the card under the pointer explode too */
   function hoverBind(){
-    [].forEach.call(document.querySelectorAll('.st-cats .st-row img'),function(im){
+    [].forEach.call(document.querySelectorAll('.st-cats .st-mini img'),function(im){
       if(im.__azh) return; im.__azh=1;
       im.addEventListener('pointerenter',function(){
         var row=im.closest('.st-row'); var i=rows.indexOf(row); if(i<0) return;
