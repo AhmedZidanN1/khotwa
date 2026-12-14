@@ -495,25 +495,6 @@
    "alt": "بوت جلد شامواه — أحذية من متجر khotwa"
   },
   {
-   "name": "صندل جلد رجالي",
-   "cat": "shoes",
-   "sub": "أحذية",
-   "price_egp": 1756,
-   "price_usd": 32.36,
-   "was_egp": 0,
-   "discount": 0,
-   "rating": 0,
-   "evals": 0,
-   "sold": "",
-   "img": "assets/img/men-leather-sandals.webp",
-   "sizes": [],
-   "colors": [],
-   "desc": "صندل جلد طبيعي بحزام أمامي ونعل مقوى مريح للاستخدام اليومي",
-   "mode": "hybrid",
-   "slug": "men-leather-sandals",
-   "alt": "صندل جلد رجالي — أحذية من متجر khotwa"
-  },
-  {
    "name": "حذاء جلد رجالي بمقدمة معدنية",
    "cat": "men",
    "sub": "أحذية رجالية",
