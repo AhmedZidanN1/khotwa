@@ -99,7 +99,7 @@
    "name": "نعال داخلي من الجل",
    "cat": "shoes",
    "sub": "مستلزمات العناية بالحذاء",
-   "price_egp": 145,
+   "price_egp": 1335,
    "price_usd": 1.33,
    "was_egp": 0,
    "discount": 0,
@@ -112,13 +112,18 @@
    "desc": "نعال داخلي من الجل — ضمن أحذية نسائية. الطلب علينا على واتساب أو بالتليفون، وبنأكد كل التفاصيل قبل التنفيذ.",
    "mode": "hybrid",
    "slug": "gel-shoe-insoles",
-   "alt": "نعال داخلي من الجل — أحذية نسائية من متجر khotwa"
+   "alt": "نعال داخلي من الجل — أحذية نسائية من متجر khotwa",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256806675581375",
+   "supplier_cost_egp": 890,
+   "supplier_price_usd": 16.46
   },
   {
    "name": "بوت نسائي بكعب عالي",
    "cat": "shoes",
    "sub": "أحذية نسائية",
-   "price_egp": 3396,
+   "price_egp": 4490,
    "price_usd": 62.59,
    "was_egp": 0,
    "discount": 0,
@@ -131,13 +136,18 @@
    "desc": "بوت جلد بكعب عالي وسحاب، للخروج والمناسبات.",
    "mode": "hybrid",
    "slug": "black-heeled-ankle-boots",
-   "alt": "بوت نسائي بكعب عالي — أحذية نسائية من متجر khotwa"
+   "alt": "بوت نسائي بكعب عالي — أحذية نسائية من متجر khotwa",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005007598817851",
+   "supplier_cost_egp": 2995,
+   "supplier_price_usd": 55.35
   },
   {
    "name": "كلوج جلد بفراء من جوه",
    "cat": "shoes",
    "sub": "أحذية للجنسين",
-   "price_egp": 1712,
+   "price_egp": 885,
    "price_usd": 31.55,
    "was_egp": 0,
    "discount": 0,
@@ -150,13 +160,18 @@
    "desc": "كلوج جلد طبيعي ببطانة فرو، دافي وسهل يتلبس كل يوم.",
    "mode": "hybrid",
    "slug": "leather-clogs-fur-lined",
-   "alt": "كلوج جلد بفراء من جوه — أحذية نسائية من متجر khotwa"
+   "alt": "كلوج جلد بفراء من جوه — أحذية نسائية من متجر khotwa",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005006012306787",
+   "supplier_cost_egp": 590,
+   "supplier_price_usd": 10.89
   },
   {
    "name": "شبشب فرو وردي",
    "cat": "shoes",
    "sub": "أحذية نسائية",
-   "price_egp": 1942,
+   "price_egp": 1940,
    "price_usd": 35.79,
    "was_egp": 0,
    "discount": 0,
@@ -169,13 +184,18 @@
    "desc": "شبشب بفرو ناعم، للبيت وللطلعات السريعة.",
    "mode": "hybrid",
    "slug": "fluffy-pink-slides",
-   "alt": "شبشب فرو وردي — أحذية نسائية من متجر khotwa"
+   "alt": "شبشب فرو وردي — أحذية نسائية من متجر khotwa",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005013272306971",
+   "supplier_cost_egp": 1295,
+   "supplier_price_usd": 23.89
   },
   {
    "name": "حذاء نسائي بكعب منصة",
    "cat": "shoes",
    "sub": "أحذية نسائية",
-   "price_egp": 1998,
+   "price_egp": 1910,
    "price_usd": 36.83,
    "was_egp": 0,
    "discount": 0,
@@ -188,13 +208,18 @@
    "desc": "حذاء بكعب منصة عالي ووشاح على القدم، ثابت في المشي.",
    "mode": "hybrid",
    "slug": "platform-wedge-heels",
-   "alt": "حذاء نسائي بكعب منصة — أحذية نسائية من متجر khotwa"
+   "alt": "حذاء نسائي بكعب منصة — أحذية نسائية من متجر khotwa",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005007969219438",
+   "supplier_cost_egp": 1275,
+   "supplier_price_usd": 23.59
   },
   {
    "name": "فرش حذاء طبي بدعم القوس",
    "cat": "shoes",
    "sub": "مستلزمات العناية بالحذاء",
-   "price_egp": 1302,
+   "price_egp": 975,
    "price_usd": 24.0,
    "was_egp": 0,
    "discount": 0,
@@ -207,13 +232,18 @@
    "desc": "فرش داخلي بفوم ذاكرة ودعم قوس القدم، بيمتص الصدمات.",
    "mode": "hybrid",
    "slug": "orthopedic-insole-arch-support",
-   "alt": "فرش حذاء طبي بدعم القوس — أحذية نسائية من متجر khotwa"
+   "alt": "فرش حذاء طبي بدعم القوس — أحذية نسائية من متجر khotwa",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005006334841985",
+   "supplier_cost_egp": 650,
+   "supplier_price_usd": 12.05
   },
   {
    "name": "فرش حذاء لتقويم القدم",
    "cat": "shoes",
    "sub": "مستلزمات العناية بالحذاء",
-   "price_egp": 1254,
+   "price_egp": 1270,
    "price_usd": 23.11,
    "was_egp": 0,
    "discount": 0,
@@ -226,13 +256,18 @@
    "desc": "فرش داخلي بيخفف ضغط الكعب وبيثبت القدم جوه الحذاء.",
    "mode": "hybrid",
    "slug": "plantar-fasciitis-insole",
-   "alt": "فرش حذاء لتقويم القدم — أحذية نسائية من متجر khotwa"
+   "alt": "فرش حذاء لتقويم القدم — أحذية نسائية من متجر khotwa",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005006918426574",
+   "supplier_cost_egp": 845,
+   "supplier_price_usd": 15.59
   },
   {
    "name": "قرن حذاء طويل من الصلب",
    "cat": "shoes",
    "sub": "مستلزمات العناية بالحذاء",
-   "price_egp": 732,
+   "price_egp": 630,
    "price_usd": 13.49,
    "was_egp": 0,
    "discount": 0,
@@ -245,13 +280,18 @@
    "desc": "قرن حذاء طويل من الصلب، بيساعدك تلبس الحذاء من غير ما تنحني.",
    "mode": "hybrid",
    "slug": "long-steel-shoe-horn",
-   "alt": "قرن حذاء طويل من الصلب — أحذية نسائية من متجر khotwa"
+   "alt": "قرن حذاء طويل من الصلب — أحذية نسائية من متجر khotwa",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005013574536025",
+   "supplier_cost_egp": 420,
+   "supplier_price_usd": 7.76
   },
   {
    "name": "طقم فرش تلميع أحذية بشعر الحصان (قطعتين)",
    "cat": "shoes",
    "sub": "مستلزمات العناية بالحذاء",
-   "price_egp": 790,
+   "price_egp": 950,
    "price_usd": 14.56,
    "was_egp": 0,
    "discount": 0,
@@ -265,13 +305,18 @@
    "mode": "hybrid",
    "slug": "horsehair-shoe-brush",
    "alt": "طقم فرش تلميع أحذية بشعر الحصان (قطعتين) — أحذية نسائية من متجر khotwa",
-   "contents": "فرشاتين"
+   "contents": "فرشاتين",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005010127330800",
+   "supplier_cost_egp": 635,
+   "supplier_price_usd": 11.7
   },
   {
    "name": "حذاء أطفال أبيض",
    "cat": "kids",
    "sub": "أحذية أطفال",
-   "price_egp": 460,
+   "price_egp": 1510,
    "price_usd": 8.48,
    "was_egp": 0,
    "discount": 0,
@@ -284,13 +329,18 @@
    "desc": "حذاء أطفال بلاصق، نعل ناعم مناسب للمشي الأول",
    "mode": "hybrid",
    "slug": "toddler-sneakers-white",
-   "alt": "حذاء أطفال أبيض — ملابس ومستلزمات أطفال من متجر khotwa"
+   "alt": "حذاء أطفال أبيض — ملابس ومستلزمات أطفال من متجر khotwa",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005005457356920",
+   "supplier_cost_egp": 1005,
+   "supplier_price_usd": 18.52
   },
   {
    "name": "حذاء قماشي أبيض سهل اللبس",
    "cat": "shoes",
    "sub": "أحذية للجنسين",
-   "price_egp": 1830,
+   "price_egp": 1605,
    "price_usd": 33.73,
    "was_egp": 0,
    "discount": 0,
@@ -303,13 +353,18 @@
    "desc": "حذاء قماشي أبيض بدون رباط، نعل مسطح مانع للانزلاق",
    "mode": "hybrid",
    "slug": "white-canvas-slip-on",
-   "alt": "حذاء قماشي أبيض سهل اللبس — أحذية من متجر khotwa"
+   "alt": "حذاء قماشي أبيض سهل اللبس — أحذية من متجر khotwa",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005012865438315",
+   "supplier_cost_egp": 1070,
+   "supplier_price_usd": 19.75
   },
   {
    "name": "شبشب شتوي بفرو",
    "cat": "shoes",
    "sub": "أحذية للجنسين",
-   "price_egp": 450,
+   "price_egp": 890,
    "price_usd": 8.29,
    "was_egp": 0,
    "discount": 0,
@@ -322,13 +377,18 @@
    "desc": "شبشب شتوي بواجهة مغلقة وبطانة فرو دافئة ونعل مضاد للانزلاق",
    "mode": "hybrid",
    "slug": "winter-fur-clogs",
-   "alt": "شبشب شتوي بفرو — أحذية منزلية من متجر khotwa"
+   "alt": "شبشب شتوي بفرو — أحذية منزلية من متجر khotwa",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256807268469917",
+   "supplier_cost_egp": 595,
+   "supplier_price_usd": 10.97
   },
   {
    "name": "حذاء جلد رجالي بمقدمة معدنية",
    "cat": "men",
    "sub": "أحذية رجالية",
-   "price_egp": 3110,
+   "price_egp": 2325,
    "price_usd": 57.32,
    "was_egp": 0,
    "discount": 0,
@@ -349,13 +409,18 @@
    "desc": "حذاء جلد طبيعي بمقدمة معدنية وكعب منخفض، شكل رسمي ينفع للشغل والمناسبات.",
    "mode": "hybrid",
    "slug": "leather-dress-shoes-metal-toe",
-   "alt": "حذاء جلد رجالي بمقدمة معدنية — أحذية رجالية من متجر khotwa"
+   "alt": "حذاء جلد رجالي بمقدمة معدنية — أحذية رجالية من متجر khotwa",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256812905024911",
+   "supplier_cost_egp": 1550,
+   "supplier_price_usd": 28.67
   },
   {
    "name": "بوت شمواه مبطن بالفرو",
    "cat": "women",
    "sub": "أحذية نسائية",
-   "price_egp": 734,
+   "price_egp": 1120,
    "price_usd": 13.53,
    "was_egp": 0,
    "discount": 0,
@@ -376,13 +441,18 @@
    "desc": "بوت شمواه قصير مبطن بالفرو من الداخل بنعل طري، دافي للشتا.",
    "mode": "hybrid",
    "slug": "suede-fur-ankle-boots",
-   "alt": "بوت شمواه مبطن بالفرو — أحذية نسائية من متجر khotwa"
+   "alt": "بوت شمواه مبطن بالفرو — أحذية نسائية من متجر khotwa",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256807849238167",
+   "supplier_cost_egp": 745,
+   "supplier_price_usd": 13.72
   },
   {
    "name": "إسبادريل قماش بتطريز",
    "cat": "women",
    "sub": "أحذية نسائية",
-   "price_egp": 1740,
+   "price_egp": 820,
    "price_usd": 32.07,
    "was_egp": 0,
    "discount": 0,
@@ -403,13 +473,18 @@
    "desc": "إسبادريل قماش بنعل حبل وتطريز على الوش، خفيف ومريح للخروج النهاري.",
    "mode": "hybrid",
    "slug": "espadrille-flamingo-embroidered",
-   "alt": "إسبادريل قماش بتطريز — أحذية نسائية من متجر khotwa"
+   "alt": "إسبادريل قماش بتطريز — أحذية نسائية من متجر khotwa",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256809426994798",
+   "supplier_cost_egp": 545,
+   "supplier_price_usd": 10.05
   },
   {
    "name": "إسبادريل كتان سادة",
    "cat": "women",
    "sub": "أحذية نسائية",
-   "price_egp": 1058,
+   "price_egp": 2930,
    "price_usd": 19.5,
    "was_egp": 0,
    "discount": 0,
@@ -430,13 +505,18 @@
    "desc": "إسبادريل كتان سادة بنعل حبل، ينفع لبس يومي في الصيف.",
    "mode": "hybrid",
    "slug": "espadrille-canvas-plain",
-   "alt": "إسبادريل كتان سادة — أحذية نسائية من متجر khotwa"
+   "alt": "إسبادريل كتان سادة — أحذية نسائية من متجر khotwa",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256806831208960",
+   "supplier_cost_egp": 1955,
+   "supplier_price_usd": 36.12
   },
   {
    "name": "شنطة تخزين أحذية قماش",
    "cat": "shoes",
    "sub": "مستلزمات العناية بالحذاء",
-   "price_egp": 1414,
+   "price_egp": 525,
    "price_usd": 26.06,
    "was_egp": 0,
    "discount": 0,
@@ -449,13 +529,18 @@
    "desc": "شنطة تخزين أحذية قماش — بنعرضها بصور من المنتج نفسه، وبنسألك على المقاس أو اللون اللي تحتاجه قبل ما نأكد الطلب.",
    "mode": "hybrid",
    "slug": "shoe-storage-bag-fabric",
-   "alt": "شنطة تخزين أحذية قماش — مستلزمات العناية بالحذاء من متجر khotwa"
+   "alt": "شنطة تخزين أحذية قماش — مستلزمات العناية بالحذاء من متجر khotwa",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256813529926306",
+   "supplier_cost_egp": 350,
+   "supplier_price_usd": 6.5
   },
   {
    "name": "شنطة تنظيم للسفر بجيوب",
    "cat": "shoes",
    "sub": "مستلزمات العناية بالحذاء",
-   "price_egp": 790,
+   "price_egp": 370,
    "price_usd": 14.56,
    "was_egp": 0,
    "discount": 0,
@@ -468,13 +553,18 @@
    "desc": "شنطة تنظيم للسفر بجيوب — بنعرضها بصور من المنتج نفسه، وبنسألك على المقاس أو اللون اللي تحتاجه قبل ما نأكد الطلب.",
    "mode": "hybrid",
    "slug": "travel-organizer-pouch-pockets",
-   "alt": "شنطة تنظيم للسفر بجيوب — مستلزمات العناية بالحذاء من متجر khotwa"
+   "alt": "شنطة تنظيم للسفر بجيوب — مستلزمات العناية بالحذاء من متجر khotwa",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256808856221921",
+   "supplier_cost_egp": 220,
+   "supplier_price_usd": 4.02
   },
   {
    "name": "كلوج صوف للشتا",
    "cat": "shoes",
    "sub": "أحذية رجالية",
-   "price_egp": 656,
+   "price_egp": 890,
    "price_usd": 12.09,
    "was_egp": 0,
    "discount": 0,
@@ -487,13 +577,18 @@
    "desc": "كلوج بوجه صوف دافي ونعل سميك مانع للانزلاق، مناسب للشتا والخروج السريع. بنعرضه بصور المنتج نفسه، وبنسألك على المقاس قبل ما نأكد الطلب.",
    "mode": "hybrid",
    "slug": "clog-fur-winter-brown",
-   "alt": "كلوج صوف للشتا — أحذية رجالية من متجر khotwa"
+   "alt": "كلوج صوف للشتا — أحذية رجالية من متجر khotwa",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256807268469917",
+   "supplier_cost_egp": 595,
+   "supplier_price_usd": 10.97
   },
   {
    "name": "كلوج أسود مخرّم",
    "cat": "shoes",
    "sub": "أحذية رجالية",
-   "price_egp": 742,
+   "price_egp": 920,
    "price_usd": 13.68,
    "was_egp": 0,
    "discount": 0,
@@ -506,16 +601,12 @@
    "desc": "كلوج مخرّم بفتحات تهوية وحزام خلفي ثابت، خفيف وينفع للحديقة والمشاوير. بنعرضه بصور المنتج نفسه، وبنسألك على المقاس قبل ما نأكد الطلب.",
    "mode": "hybrid",
    "slug": "clog-black-garden",
-   "alt": "كلوج أسود مخرّم — أحذية رجالية من متجر khotwa"
+   "alt": "كلوج أسود مخرّم — أحذية رجالية من متجر khotwa",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256806503167685",
+   "supplier_cost_egp": 615,
+   "supplier_price_usd": 11.37
   }
- ],
- "hero": [
-  "womens-high-stiletto-heel-shoe",
-  "womens-wool-lined-sport-shoes",
-  "mens-memory-foam-slippers-tpr"
- ],
- "meta": {
-  "usd_egp": 54.2565,
-  "generated": "2026-12-12"
- }
+ ]
 }
